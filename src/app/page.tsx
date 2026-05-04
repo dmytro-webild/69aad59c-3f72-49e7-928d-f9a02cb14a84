@@ -68,7 +68,11 @@ export default function YuganCarCarePage() {
             useInvertedBackground={false}
             features={[
               {
-                title: "Advanced Cleaning",                description: "We use RO water for car wash to prevent mineral stains and ensure a streak-free shine.",                bentoComponent: "reveal-icon",                icon: Droplet,
+                title: "Advanced Cleaning",                description: "We use RO water for car wash to prevent mineral stains and ensure a streak-free shine.",                bentoComponent: "media-stack",                items: [
+                  { imageSrc: "http://img.b2bpic.net/free-photo/car-wash-service_23-2149342625.jpg", imageAlt: "RO Water Wash" },
+                  { imageSrc: "http://img.b2bpic.net/free-photo/cleaning-foam-car_1234-5678.jpg", imageAlt: "Foam Cleaning" },
+                  { imageSrc: "http://img.b2bpic.net/free-photo/car-polishing_9876-5432.jpg", imageAlt: "Finishing Polish" }
+                ]
               },
               {
                 title: "Interior Restoration",                description: "Deep dry cleaning, upholstery care, and leather conditioning to make your car feel brand new.",                bentoComponent: "reveal-icon",                icon: Car,
