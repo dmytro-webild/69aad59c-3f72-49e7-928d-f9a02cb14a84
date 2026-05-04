@@ -89,7 +89,7 @@ export default function YuganCarCarePage() {
           title="Ready for a Professional Detail?"
           description="Visit us at Yugan's Park, 19/735, Muthur Rd, Kongu Nagar, Vellakoil, Tamil Nadu. Or call us to schedule your service."
           buttons={[
-            { text: "Call: 09585500400", href: "tel:09585500400" },
+            { text: "Tap to Call: 09585500400", href: "tel:09585500400" },
             { text: "Get Directions", href: "https://maps.google.com/?q=XP68+HXQ+Yugan's+Park+Vellakoil" }
           ]}
           background={{ variant: "rotated-rays-animated" }}
